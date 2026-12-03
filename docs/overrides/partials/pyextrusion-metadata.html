@@ -38,8 +38,11 @@
   {% set graph.nodes = [{"@type": "BreadcrumbList", "@id": canonical ~ "#breadcrumb", "itemListElement": crumbs.items}] %}
 {% endif %}
 {% if page.meta.author_profile %}
+  {% set orcid_url = "https://orcid.org/0009-0003-8673-1831" %}
   {% set author = {"@type": "Person", "@id": author_id, "url": author_url, "name": config.site_author,
-                   "jobTitle": "Aluminium Extrusion Professional & Industrial Software Developer"} %}
+                   "jobTitle": "Aluminium Extrusion Professional & Industrial Software Developer",
+                   "identifier": {"@type": "PropertyValue", "propertyID": "ORCID", "value": "0009-0003-8673-1831"},
+                   "sameAs": [orcid_url, "https://github.com/enrique-co"]} %}
   {% if page.meta.author_portrait %}
     {% set author = dict(author, image=home_url ~ page.meta.author_portrait.path) %}
   {% endif %}

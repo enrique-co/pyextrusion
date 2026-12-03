@@ -242,6 +242,6 @@ MkDocs source is included under `docs/` and configured by `mkdocs.yml`. The docu
 ## Project identity
 
 - Project: **PyExtrusion**
-- Creator and lead author: [Enrique Calvo Ordonez](https://pyextrusion.com/about/enrique-calvo-ordonez/)
+- Creator and lead author: [Enrique Calvo Ordonez](https://pyextrusion.com/about/enrique-calvo-ordonez/) ([ORCID 0009-0003-8673-1831](https://orcid.org/0009-0003-8673-1831))
 - Website: https://pyextrusion.com
 - License: **Apache-2.0**

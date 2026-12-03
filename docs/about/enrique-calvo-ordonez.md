@@ -13,6 +13,8 @@ Enrique Calvo Ordonez has worked in aluminium extrusion since 2013. His experien
 
 He develops industrial software in Python for extrusion workflows, bringing together shop-floor experience and software development. He is the creator and lead author of PyExtrusion.
 
+[ORCID 0009-0003-8673-1831](https://orcid.org/0009-0003-8673-1831) · [GitHub profile](https://github.com/enrique-co)
+
 ## Origin and purpose of PyExtrusion
 
 PyExtrusion grew out of the need to make recurring direct extrusion calculations reusable across engineering and production workflows. It provides one Python toolkit for evaluating process configurations, planning orders, exploring bounded analytical models and estimating basic production costs from explicit inputs.

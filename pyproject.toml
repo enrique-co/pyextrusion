@@ -30,6 +30,7 @@ PyPI = "https://pypi.org/project/pyextrusion/"
 Repository = "https://github.com/enrique-co/pyextrusion"
 Issues = "https://github.com/enrique-co/pyextrusion/issues"
 Changelog = "https://github.com/enrique-co/pyextrusion/blob/main/CHANGELOG.md"
+"Author ORCID" = "https://orcid.org/0009-0003-8673-1831"
 
 [project.scripts]
 pyextrusion = "pyextrusion.cli:main"
