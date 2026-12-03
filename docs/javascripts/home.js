@@ -34,8 +34,6 @@
     });
   }
   const search = document.querySelector('.px-search-trigger');
-  const dialog = document.querySelector('.px-search-wrap [role="dialog"]');
-  if (dialog) dialog.setAttribute('aria-label', 'Search documentation');
   if (search) search.addEventListener('click', () => {
     document.getElementById('__search').click();
     document.querySelector('.md-search__input')?.focus();

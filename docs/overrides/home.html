@@ -25,7 +25,8 @@
       <button type="button" class="md-header__button md-icon px-search-trigger" aria-label="Search documentation">
         {% include ".icons/material/magnify.svg" %}
       </button>
-      {% include "partials/search.html" %}
+      {% set search_markup %}{% include "partials/search.html" %}{% endset %}
+      {{ search_markup | replace('data-md-component="search" role="dialog"', 'data-md-component="search" role="dialog" aria-label="Search documentation"') }}
     </div>
     <details class="px-mobile-nav">
       <summary aria-label="Toggle navigation"><span class="px-menu-lines" aria-hidden="true"></span><span>Menu</span></summary>
