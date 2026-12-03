@@ -21,3 +21,11 @@
 .md-typeset code {
   font-size: .86em;
 }
+
+.md-typeset .px-author-portrait {
+  float: inline-end;
+  width: min(33%, 12rem);
+  height: auto;
+  margin: 0 0 1rem 1rem;
+  border-radius: .55rem;
+}

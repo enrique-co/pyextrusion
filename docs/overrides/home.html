@@ -1,15 +1,11 @@
-{% extends "base.html" %}
+{% extends "main.html" %}
 
-{% block htmltitle %}<title>PyExtrusion — Engineering Aluminium Extrusion</title>{% endblock %}
 {% block fonts %}{% endblock %}
 {% block extrahead %}
+  {{ super() }}
   <link rel="icon" href="{{ 'assets/brand/favicon.png' | url }}">
   <link rel="stylesheet" href="{{ 'stylesheets/home.css' | url }}">
   <meta name="theme-color" content="#ffffff">
-  <meta property="og:title" content="PyExtrusion — A beautiful extrusion">
-  <meta property="og:description" content="Engineering Aluminium Extrusion. Deterministic production planning, analytical engineering and economics in Python.">
-  <meta property="og:image" content="{{ config.site_url }}assets/brand/hero-1672.webp">
-  <meta property="og:type" content="website">
 {% endblock %}
 
 {% block header %}
@@ -26,10 +22,11 @@
       <a href="https://pypi.org/project/pyextrusion/">PyPI <span aria-hidden="true">↗</span></a>
     </nav>
     <div class="px-search-wrap">
-      <label class="md-header__button md-icon px-search-trigger" for="__search" role="button" aria-label="Search documentation" tabindex="0">
+      <button type="button" class="md-header__button md-icon px-search-trigger" aria-label="Search documentation">
         {% include ".icons/material/magnify.svg" %}
-      </label>
-      {% include "partials/search.html" %}
+      </button>
+      {% set search_markup %}{% include "partials/search.html" %}{% endset %}
+      {{ search_markup | replace('data-md-component="search" role="dialog"', 'data-md-component="search" role="dialog" aria-label="Search documentation"') }}
     </div>
     <details class="px-mobile-nav">
       <summary aria-label="Toggle navigation"><span class="px-menu-lines" aria-hidden="true"></span><span>Menu</span></summary>
@@ -62,7 +59,7 @@
     <a class="px-to-top" href="#engineering-aluminium-extrusion">Back to top <span aria-hidden="true">↑</span></a>
   </div>
   <div class="px-shell px-footer__bottom">
-    <p>© 2026 Enrique Calvo Ordonez · Apache-2.0</p>
+    <p>© 2026 <a href="{{ 'about/enrique-calvo-ordonez/' | url }}">Enrique Calvo Ordonez</a> · Apache-2.0</p>
     <nav aria-label="Project links"><a href="{{ 'about/project/' | url }}">About</a><a href="{{ 'about/citation/' | url }}">Cite PyExtrusion</a><a href="{{ 'about/license/' | url }}">Licence</a><a href="{{ 'about/changelog/' | url }}">Changelog</a></nav>
     <a class="px-python-powered" href="https://www.python.org/" aria-label="Powered by the Python programming language">
       <img src="{{ 'assets/brand/python-powered-w-200x80.png' | url }}" width="140" height="56" alt="Python Powered" loading="lazy">

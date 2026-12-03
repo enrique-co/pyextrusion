@@ -1,7 +1,8 @@
 ---
+seo_title: "PyExtrusion · Python Library for Aluminium Extrusion"
+description: "Python library for direct aluminium extrusion calculations, production planning, analytical engineering models and production economics."
 template: home.html
 title: Home
-description: Engineering Aluminium Extrusion. Deterministic production planning, analytical engineering models and production economics in Python.
 hide:
   - navigation
   - toc
@@ -19,7 +20,7 @@ hide:
     <p class="px-hero__meta"><span>v0.20.0</span><span>Python ≥ 3.10</span><span>Apache-2.0</span></p>
   </div>
   <figure class="px-hero__art">
-    <img src="assets/brand/hero-840.webp" srcset="assets/brand/hero-840.webp 840w, assets/brand/hero-1672.webp 1672w" sizes="(min-width: 1000px) 58vw, 92vw" width="1672" height="941" fetchpriority="high" alt="Technical pencil drawing of an aluminium extrusion profile with the blue π flower and the PyExtrusion signature: A beautiful extrusion.">
+    <img src="assets/brand/hero-840.webp" srcset="assets/brand/hero-640.webp 640w, assets/brand/hero-840.webp 840w, assets/brand/hero-1672.webp 1672w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1000px) calc(55vw - 39px), (min-width: 1336px) 690px, calc(56.5vw - 67px)" width="1672" height="941" fetchpriority="high" alt="Technical pencil drawing of an aluminium extrusion profile with the blue π flower and the PyExtrusion signature: A beautiful extrusion.">
   </figure>
 </section>
 
@@ -45,7 +46,7 @@ hide:
       <h3>Production <span>&amp; Planning</span></h3>
       <p>Turn press, profile and process inputs into billet sizing, production quantities and technical press time.</p>
       <ul><li>Geometry &amp; productivity</li><li>Multi-billet configurations</li><li>Sequences &amp; press comparison</li></ul>
-      <a class="px-text-link" href="user-guide/">Plan a production <span aria-hidden="true">↗</span></a>
+      <a class="px-text-link" href="user-guide/planning/">Plan a production <span aria-hidden="true">↗</span></a>
     </article>
     <article class="px-area">
       <div class="px-area__top"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 5v28h29M11 28c6 0 5-13 11-13s5 8 12-8M12 9h6M26 28h6"/><circle cx="22" cy="15" r="2.5" fill="white"/></svg><span>02</span></div>

@@ -1,3 +1,8 @@
+---
+seo_title: "PyExtrusion API Reference for Developers"
+description: "Find the Python production, engineering and economics APIs, JSON contracts, CLI commands, integration examples and error reference."
+---
+
 # API Reference
 
 This section is for developers integrating PyExtrusion into Python

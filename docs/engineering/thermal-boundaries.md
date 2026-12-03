@@ -1,3 +1,8 @@
+---
+seo_title: "Analytical Thermal Models for Direct Extrusion"
+description: "Review the limited Stüwe estimate, Saha local thermal source terms and Sheppard interface temperature calculation and their scope."
+---
+
 # Thermal Boundaries
 
 PyExtrusion 0.20.0 exposes three distinct thermal tool families. They must not

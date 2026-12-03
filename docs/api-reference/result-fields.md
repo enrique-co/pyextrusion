@@ -1,3 +1,8 @@
+---
+seo_title: "Extrusion Calculation Result Field Reference"
+description: "Look up named PyExtrusion result fields for geometry, production, scrap, productivity and timing, including process and order-level outputs."
+---
+
 # Result field glossary
 
 PyExtrusion 0.20.0. These are the exact structured production result paths for `result.value()`, `result.select()` and the CLI. Trim/event fields are additive. See [trim topology and legacy migration](../user-guide/trim-topology.md) for canonical units, retained compatibility names, partial pulls and commercial positions versus physical events. Engineering and Economics expose their own result objects.

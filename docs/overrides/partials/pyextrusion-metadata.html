@@ -1,0 +1,63 @@
+{% set home_url = config.site_url %}
+{% set author_url = home_url ~ "about/enrique-calvo-ordonez/" %}
+{% set author_id = author_url ~ "#person" %}
+{% set software_id = home_url ~ "#software" %}
+{% set website_id = home_url ~ "#website" %}
+{% set canonical = page.canonical_url %}
+{% set social_image = home_url ~ "assets/brand/hero-1672.webp" %}
+<meta property="og:title" content="{{ page.meta.seo_title | e }}">
+<meta property="og:description" content="{{ page.meta.description | e }}">
+<meta property="og:url" content="{{ canonical | e }}">
+<meta property="og:site_name" content="{{ config.site_name | e }}">
+<meta property="og:type" content="{{ 'profile' if page.meta.author_profile else ('article' if page.meta.tech_article else 'website') }}">
+<meta property="og:image" content="{{ social_image | e }}">
+<meta property="og:image:alt" content="Technical pencil drawing of an aluminium extrusion profile with the PyExtrusion wordmark.">
+<meta property="og:image:width" content="1672">
+<meta property="og:image:height" content="941">
+
+{% set graph = namespace(nodes=[]) %}
+{% if page.is_homepage %}
+  {% set graph.nodes = [
+    {"@type": "WebSite", "@id": website_id, "url": home_url, "name": config.site_name, "inLanguage": "en"},
+    {"@type": "SoftwareSourceCode", "@id": software_id, "url": home_url, "name": config.site_name,
+     "description": page.meta.description, "codeRepository": config.repo_url, "programmingLanguage": "Python",
+     "version": config.extra.release_version, "license": "https://www.apache.org/licenses/LICENSE-2.0",
+     "creator": {"@id": author_id}}
+  ] %}
+{% else %}
+  {% set labels = {"about": "About", "api-reference": "API Reference", "engineering": "Engineering",
+                   "technical-reference": "Technical Reference", "user-guide": "User Guide"} %}
+  {% set section = page.url.split("/")[0] %}
+  {% set section_url = home_url ~ (section ~ "/project/" if section == "about" else section ~ "/") %}
+  {% set crumbs = namespace(items=[{"@type": "ListItem", "position": 1, "name": "Home", "item": home_url}]) %}
+  {% if section in labels and canonical != section_url %}
+    {% set crumbs.items = crumbs.items + [{"@type": "ListItem", "position": 2, "name": labels[section], "item": section_url}] %}
+  {% endif %}
+  {% set current = config.site_author if page.meta.author_profile else (labels[section] if canonical == section_url and section != "about" and section in labels else page.title) %}
+  {% set crumbs.items = crumbs.items + [{"@type": "ListItem", "position": crumbs.items | length + 1, "name": current, "item": canonical}] %}
+  {% set graph.nodes = [{"@type": "BreadcrumbList", "@id": canonical ~ "#breadcrumb", "itemListElement": crumbs.items}] %}
+{% endif %}
+{% if page.meta.author_profile %}
+  {% set orcid_url = "https://orcid.org/0009-0003-8673-1831" %}
+  {% set author = {"@type": "Person", "@id": author_id, "url": author_url, "name": config.site_author,
+                   "jobTitle": "Aluminium Extrusion Professional & Industrial Software Developer",
+                   "identifier": {"@type": "PropertyValue", "propertyID": "ORCID", "value": "0009-0003-8673-1831"},
+                   "sameAs": [orcid_url, "https://github.com/enrique-co"]} %}
+  {% if page.meta.author_portrait %}
+    {% set author = dict(author, image=home_url ~ page.meta.author_portrait.path) %}
+  {% endif %}
+  {% set graph.nodes = graph.nodes + [
+    {"@type": "ProfilePage", "@id": canonical ~ "#profile", "url": canonical, "name": config.site_author,
+     "description": page.meta.description, "inLanguage": "en", "isPartOf": {"@id": website_id},
+     "mainEntity": {"@id": author_id}},
+    author
+  ] %}
+{% endif %}
+{% if page.meta.tech_article %}
+  {% set graph.nodes = graph.nodes + [
+    {"@type": "TechArticle", "@id": canonical ~ "#article", "url": canonical, "headline": page.meta.seo_title,
+     "description": page.meta.description, "inLanguage": "en", "about": {"@id": software_id},
+     "isPartOf": {"@id": website_id}, "mainEntityOfPage": canonical}
+  ] %}
+{% endif %}
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@graph": graph.nodes} | tojson }}</script>

@@ -1,3 +1,8 @@
+---
+seo_title: "Python API for Extrusion Costs and Margins"
+description: "Use the economics API to pass explicit production times, material and scrap quantities, tooling costs and sales assumptions."
+---
+
 # Economics API
 
 The deterministic economics interface is available from

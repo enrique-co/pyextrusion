@@ -1,3 +1,8 @@
+---
+seo_title: "Extrusion Input Units, Ranges and Validation"
+description: "Check published industrial input ranges, unit conventions and how PyExtrusion validates calculations at numerical boundaries."
+---
+
 # Inputs & Validation
 
 ## Public industrial input limits

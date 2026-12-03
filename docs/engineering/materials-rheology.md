@@ -1,3 +1,8 @@
+---
+seo_title: "AA6060 and AA6063 Extrusion Rheology"
+description: "Understand the public alloy datasets, equivalent geometry, strain rate, Zener-Hollomon and steady-state flow stress used by PyExtrusion."
+---
+
 # Materials & Rheology
 
 ## Constitutive models

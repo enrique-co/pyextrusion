@@ -1,14 +1,19 @@
+---
+seo_title: "Supported Extrusion Processes and Model Boundaries"
+description: "Check which production geometries and analytical engineering calculations PyExtrusion supports and how to interpret the limits."
+---
+
 # Model boundaries
 
 Understanding what a tool does **not** calculate is as important as understanding what it does.
 
-### Current process scope
+## Current process scope
 
 PyExtrusion 0.20.0 is intended for **direct aluminium extrusion**.
 
 Canonical trim is an industrial total reject reserve per incoming billet, not a predicted metallurgical charge-weld length. Positive-trim multibillet topology reserves final-saw boundaries per actual billet contribution. Zero trim retains the historical end-preparation convention and does not certify weld quality. No new saw-operation time, press delay or thermal/mechanical law is introduced. See [trim topology and migration](trim-topology.md).
 
-### Current supported production geometry
+## Current supported production geometry
 
 The current model supports:
 
@@ -18,7 +23,7 @@ The current model supports:
 
 A scenario requiring three or more complete sequential profiles/pulls from one billet is outside the current supported model.
 
-### Engineering scope and exclusions
+## Engineering scope and exclusions
 
 PyExtrusion includes separate source-traced AA6063 and AA6060 constitutive
 models. The composed single-operation estimate and the following mechanical and
@@ -70,7 +75,7 @@ PyExtrusion does not currently provide a complete model for:
 - multi-press work allocation;
 - automatic selection of a "best" press.
 
-### Sequence timing boundary
+## Sequence timing boundary
 
 A production sequence is a mathematical accumulation of the technical press time calculated for each supplied order.
 
@@ -78,7 +83,7 @@ The end of one calculated order is the start of the next one in the returned seq
 
 This is useful for comparing pure press-time requirements, but it should not be presented as a guaranteed plant completion time.
 
-### Engineering judgement remains necessary
+## Engineering judgement remains necessary
 
 PyExtrusion is an engineering calculation aid. It does not replace:
 

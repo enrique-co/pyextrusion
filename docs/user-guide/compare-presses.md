@@ -1,10 +1,15 @@
+---
+seo_title: "Compare Aluminium Extrusion Process Scenarios"
+description: "Compare a profile process, one planning request or a production sequence across candidate extrusion presses using the same inputs."
+---
+
 # Compare two or more presses
 
 PyExtrusion can apply the **same technical input** to two or more presses and return the calculated alternatives.
 
 It does not choose a winner.
 
-### Compare a process
+## Compare a process
 
 ```python
 from pyextrusion import compare_processes
@@ -19,7 +24,7 @@ This answers questions such as:
 
 > How does the same profile/process fit each press before I decide on a production quantity?
 
-### Compare one planning request
+## Compare one planning request
 
 ```python
 from pyextrusion import compare_planning, PlanningRequest
@@ -45,7 +50,7 @@ Typical comparison values include:
 - technical press time;
 - productivity-related outputs.
 
-### Compare a complete sequence
+## Compare a complete sequence
 
 ```python
 from pyextrusion import compare_production_sequences
@@ -62,7 +67,7 @@ Every press receives:
 - in the same order;
 - with the same quantity requests.
 
-### What comparison does not do
+## What comparison does not do
 
 PyExtrusion does not:
 
@@ -75,7 +80,7 @@ PyExtrusion does not:
 
 The user or consuming application decides what to do with the calculated alternatives.
 
-### Why no automatic winner?
+## Why no automatic winner?
 
 A real industrial choice can depend on factors outside the calculation engine: die availability, alloy campaign, maintenance state, customer priority, operator constraints, downstream equipment and many other plant-specific considerations.
 

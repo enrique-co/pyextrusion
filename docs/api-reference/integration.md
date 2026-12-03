@@ -1,3 +1,8 @@
+---
+seo_title: "Integrating PyExtrusion into Industrial Applications"
+description: "Integrate PyExtrusion into Python workflows using a press configuration, case inputs, planning requests and versioned JSON."
+---
+
 # PyExtrusion integration guide — 0.20.0
 
 New inputs should use `trim_total_per_billet_m`. The synthetic examples below use that canonical total. Legacy `front_scrap_m` remains per billet for p=1 and per sequential pull for p=2; migrate explicitly with a verified family. Canonical and non-null legacy inputs cannot be combined. See [explicit migration and public event counters](../user-guide/trim-topology.md).

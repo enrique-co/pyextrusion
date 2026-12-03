@@ -1,3 +1,8 @@
+---
+seo_title: "Interpreting PyExtrusion Results and Model Limits"
+description: "Distinguish model outputs, engineering indicators and assumptions when interpreting extrusion production and planning results."
+---
+
 # Boundaries & Interpretation
 
 ## Model boundaries

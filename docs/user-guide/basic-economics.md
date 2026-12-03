@@ -1,3 +1,9 @@
+---
+seo_title: "Aluminium Extrusion Cost Analysis in Python"
+description: "Estimate press, material, scrap and tooling costs and sales margins from explicit assumptions using PyExtrusion's basic economics layer."
+tech_article: true
+---
+
 # Basic economics
 
 PyExtrusion includes a deliberately simple deterministic economics layer under `pyextrusion.economics`.

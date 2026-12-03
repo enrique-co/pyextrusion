@@ -1,3 +1,8 @@
+---
+seo_title: "Python API for Extrusion Engineering Models"
+description: "Use the public Python interfaces for AA6060 and AA6063 rheology, equivalent-axisymmetric pressure estimates and bounded thermal calculations."
+---
+
 # Engineering API
 
 The public analytical interface is available from `pyextrusion.engineering`.

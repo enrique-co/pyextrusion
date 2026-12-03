@@ -1,6 +1,11 @@
+---
+seo_title: "How to Cite PyExtrusion Software"
+description: "Cite PyExtrusion by Enrique Calvo Ordonez using the versioned release and machine-readable software citation metadata."
+---
+
 # Citation
 
-Suggested software citation:
+Suggested software citation. The author is [Enrique Calvo Ordonez](enrique-calvo-ordonez.md), [ORCID 0009-0003-8673-1831](https://orcid.org/0009-0003-8673-1831).
 
 > Enrique Calvo Ordonez. *PyExtrusion: Engineering calculation toolkit for aluminium extrusion*. Version 0.20.0, 2026-11-03. https://pyextrusion.com
 

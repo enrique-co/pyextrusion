@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block htmltitle %}
+  {% if page and page.meta.seo_title %}
+    {% if page.is_homepage %}
+      <title>{{ page.meta.seo_title | e }}</title>
+    {% else %}
+      <title>{{ page.meta.seo_title | e }} | {{ config.site_name | e }}</title>
+    {% endif %}
+  {% else %}
+    {{ super() }}
+  {% endif %}
+{% endblock %}
+
+{% block extrahead %}
+  {{ super() }}
+  {% if page and page.canonical_url and page.meta.seo_title %}
+    {% include "partials/pyextrusion-metadata.html" %}
+  {% endif %}
+{% endblock %}
+
+{% block scripts %}
+  {{ super() }}
+  {% if page and page.content and 'class="arithmatex"' in page.content %}
+    <script defer src="{{ 'javascripts/mathjax.js' | url }}"></script>
+    <script defer src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+  {% endif %}
+{% endblock %}

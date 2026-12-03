@@ -1,3 +1,8 @@
+---
+seo_title: "Python API for Extrusion Production and Planning"
+description: "Find the Python objects and functions for evaluating an extrusion process, planning production and comparing presses or order sequences."
+---
+
 # Python API
 
 `Process`, `Production` and `calculate_simple` accept canonical `trim_total_per_billet_m`. Use `migrate_legacy_trim(case, profiles_per_billet=2)` for a verified legacy two-pull case. Non-null legacy/canonical combinations are rejected. See [trim contract, migration and public counters](../user-guide/trim-topology.md).

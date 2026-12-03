@@ -1,8 +1,13 @@
+---
+seo_title: "Define Profile and Process Inputs for Extrusion"
+description: "Set profile section data, die exits, finished cut length, exit speed and other process inputs before an extrusion calculation."
+---
+
 # Define a profile and process
 
 PyExtrusion deliberately separates the **profile** from the **process conditions**.
 
-### Profile
+## Profile
 
 A `Profile` describes the section being extruded.
 
@@ -16,13 +21,13 @@ profile = Profile(
 )
 ```
 
-#### Required profile information
+### Required profile information
 
 - `linear_weight_kg_m`: linear weight of **one exit**, in kg/m;
 - `exits`: number of die exits;
 - `profile_type`: physical family of the profile.
 
-#### Supported profile types
+### Supported profile types
 
 | User value | Meaning | Internal family |
 |---|---|---|
@@ -33,7 +38,7 @@ profile = Profile(
 
 The profile type is required. PyExtrusion does not guess it.
 
-#### Exits are strict integers
+### Exits are strict integers
 
 Valid:
 
@@ -52,7 +57,7 @@ Invalid:
 True
 ```
 
-### Process
+## Process
 
 A `Process` describes **how the profile is extruded**, not how much will be produced.
 
@@ -67,7 +72,7 @@ process = Process(
 )
 ```
 
-#### Main process inputs
+### Main process inputs
 
 - exit/profile speed;
 - cut length;
@@ -83,7 +88,7 @@ See [trim topology and legacy migration](trim-topology.md). In particular, a syn
 
 The butt input and plant butt rules retain physical mm values. Defaults remain 15 mm for solid/plate and 20 mm for hollow/tubular. No numeric input migration is required. Butt mass uses density and the container-bore section. The engine converts this mass to an equivalent incoming-billet length internally, once. `billet_kg_per_mm_override` changes the incoming-billet coefficient and upstream billet-saw loss, not that physical butt mass. The v0.18.0 correction can change calculated lengths, losses and discrete feasibility compared with earlier calculations, which used the incoming-billet section for the butt.
 
-### Important process ranges
+## Important process ranges
 
 | Input | Supported range / rule |
 |---|---|
@@ -100,7 +105,7 @@ cut_length_mm=7
 
 means **7 mm**, not 7 m, and is rejected.
 
-### Enter ram speed instead of exit speed
+## Enter ram speed instead of exit speed
 
 If your plant works naturally with ram speed, you can provide it as the speed input:
 
@@ -117,7 +122,7 @@ PyExtrusion then derives the corresponding profile exit speed from the press/pro
 
 Do not supply both ram speed and exit speed for the same process. They are alternative inputs.
 
-### Build a PlanningCase
+## Build a PlanningCase
 
 ```python
 from pyextrusion import PlanningCase

@@ -1,3 +1,8 @@
+---
+seo_title: "Apache 2.0 Licence and Project Attribution"
+description: "Find the Apache 2.0 licence, original project attribution and third-party trademark information for PyExtrusion."
+---
+
 # License and attribution
 
 PyExtrusion is released under the **Apache License 2.0**.

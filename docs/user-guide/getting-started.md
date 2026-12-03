@@ -1,12 +1,17 @@
+---
+seo_title: "Install PyExtrusion and Run a First Calculation"
+description: "Install PyExtrusion and work through a synthetic direct-extrusion example from press and profile inputs to a production plan."
+---
+
 # Installation and first steps
 
 This guide covers **PyExtrusion 0.20.0**. The synthetic example below uses canonical total trim per incoming billet. For older input files, follow [explicit legacy migration](trim-topology.md#legacy-api-and-json-migration).
 
-### Requirements
+## Requirements
 
 PyExtrusion requires **Python 3.10 or newer**.
 
-### Install PyExtrusion
+## Install PyExtrusion
 
 From PyPI:
 
@@ -29,9 +34,9 @@ pyextrusion info
 
 The output should identify PyExtrusion 0.20.0 and RELEASED.
 
-### Recommended: use a virtual environment
+## Recommended: use a virtual environment
 
-#### Windows PowerShell
+### Windows PowerShell
 
 ```powershell
 py -m venv .venv
@@ -39,7 +44,7 @@ py -m venv .venv
 .venv\Scripts\python -m pip install pyextrusion==0.20.0
 ```
 
-#### Linux / macOS
+### Linux / macOS
 
 ```bash
 python3 -m venv .venv
@@ -47,7 +52,7 @@ python3 -m venv .venv
 .venv/bin/python -m pip install pyextrusion==0.20.0
 ```
 
-### Your first PyExtrusion objects
+## Your first PyExtrusion objects
 
 A normal operational calculation is built from four ideas:
 
@@ -77,7 +82,7 @@ from pyextrusion import (
 )
 ```
 
-### First complete example
+## First complete example
 
 ```python
 from pyextrusion import (

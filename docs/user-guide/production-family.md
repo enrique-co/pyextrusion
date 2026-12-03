@@ -1,3 +1,8 @@
+---
+seo_title: "Choose an Aluminium Extrusion Production Family"
+description: "Select a production family and a billet grouping, compare the selected configuration with the automatic recommendation and save the case."
+---
+
 # Choose a production family
 
 Explicit production-family selection is available in **PyExtrusion 0.20.0**.

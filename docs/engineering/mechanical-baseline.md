@@ -1,3 +1,8 @@
+---
+seo_title: "Extrusion Pressure and Force Screening Baseline"
+description: "Understand the equivalent-axisymmetric pressure components, force naming and press comparison used for mechanical screening."
+---
+
 # Mechanical Baseline
 
 ## Pressure components

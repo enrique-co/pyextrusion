@@ -1,3 +1,8 @@
+---
+seo_title: "Extrusion Planning, Sequence and Comparison Rules"
+description: "Understand complete-billet planning, press time windows, technical sequence timing and how the same inputs are compared across presses."
+---
+
 # Planning, Sequences & Comparisons
 
 ## Planning semantics

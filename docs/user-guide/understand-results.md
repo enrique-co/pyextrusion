@@ -1,3 +1,8 @@
+---
+seo_title: "Interpret PyExtrusion Production Calculation Results"
+description: "Read configuration, geometry, scrap and timing outputs and distinguish support, viability, warnings and practical process assumptions."
+---
+
 # Understand the results
 
 ## Butt trace and coefficient source

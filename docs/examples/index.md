@@ -1,3 +1,8 @@
+---
+seo_title: "Worked Python Examples for Aluminium Extrusion"
+description: "Explore synthetic Python examples for press setup, extrusion configurations, billet sizing, planning, and interpretation of calculation results."
+---
+
 # Examples
 
 The `examples/` directory contains runnable Python and JSON examples.

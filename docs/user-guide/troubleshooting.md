@@ -1,8 +1,13 @@
+---
+seo_title: "Troubleshoot PyExtrusion Inputs and Validation Errors"
+description: "Diagnose common PyExtrusion input problems, including incorrect units, invalid die exit counts and conflicting trim fields."
+---
+
 # Errors and troubleshooting
 
 PyExtrusion uses stable public error codes beginning with `PX`.
 
-### Common error categories
+## Common error categories
 
 | Code | Name | Typical meaning |
 |---|---|---|
@@ -20,7 +25,7 @@ PyExtrusion uses stable public error codes beginning with `PX`.
 | PX1012 | InvalidProductionSequence | Invalid production sequence |
 | PX1013 | InvalidComparison | Invalid multi-press comparison |
 
-### Example: wrong unit
+## Example: wrong unit
 
 Input:
 
@@ -39,7 +44,7 @@ Correct:
 cut_length_mm=7000
 ```
 
-### Example: canonical trim combined with legacy zero
+## Example: canonical trim combined with legacy zero
 
 Rejected as ambiguous:
 
@@ -50,7 +55,7 @@ Process(exit_speed_m_min=24, cut_length_mm=7000,
 
 For a new canonical case, omit both legacy fields (or use None). For existing data, first verify the old family and [migrate explicitly](trim-topology.md#legacy-api-and-json-migration). There is no automatic precedence, and simply renaming front_scrap_m can halve the intended total for p=2.
 
-### Example: fractional exits
+## Example: fractional exits
 
 Invalid:
 
@@ -64,7 +69,7 @@ Profile(
 
 The number of exits must be a whole positive integer.
 
-### Example: numeric string in JSON
+## Example: numeric string in JSON
 
 Invalid:
 
@@ -80,15 +85,15 @@ Correct:
 
 PyExtrusion does not silently convert numeric strings.
 
-### Example: sequence contains a time-window order
+## Example: sequence contains a time-window order
 
 A sequence represents explicit production orders. Requests such as `PlanningRequest.hours(2)` are capacity questions and should be calculated independently, not used as a normal `ProductionOrder` quantity.
 
-### Example: unsupported but not necessarily impossible in the real world
+## Example: unsupported but not necessarily impossible in the real world
 
 If PyExtrusion says a scenario is `supported=False`, it means the current model is not approved to calculate that configuration. It does **not** necessarily mean the physical process is impossible in every extrusion plant.
 
-### CLI help
+## CLI help
 
 Use:
 

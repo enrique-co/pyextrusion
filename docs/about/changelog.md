@@ -1,3 +1,8 @@
+---
+seo_title: "PyExtrusion Release Notes and Changelog"
+description: "Read PyExtrusion release notes for changes to production planning, engineering models, JSON schemas and input migration."
+---
+
 # Changelog
 
 ## 0.20.0 — 2026-11-03

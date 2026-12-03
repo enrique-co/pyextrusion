@@ -1,3 +1,8 @@
+---
+seo_title: "PyExtrusion User Guide for Direct Aluminium Extrusion"
+description: "Learn how to define a press and a profile, calculate a process, plan production and explore engineering and economics in PyExtrusion."
+---
+
 # User Guide
 
 Use this guide to learn PyExtrusion 0.20.0 from a practical, task-oriented
