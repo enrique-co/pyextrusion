@@ -1,3 +1,9 @@
+---
+seo_title: "Extrusion Ratio and Ram Speed Calculations"
+description: "Calculate extrusion ratio and ram speed in Python, and see how container bore, actual billet diameter and the number of die exits enter the geometry."
+tech_article: true
+---
+
 # Geometry & Speeds
 
 ## Direct extrusion and the container reference area

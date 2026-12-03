@@ -37,7 +37,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, label:focus-visibl
 .px-nav a span { margin-left: 4px; color: var(--px-muted); }
 .px-mobile-nav { display: none; }
 .px-search-wrap { display: flex; color: var(--px-ink); }
-.px-search-trigger { display: none; }
+.px-search-trigger { display: none; border: 0; background: none; color: inherit; cursor: pointer; }
 .px-search-wrap .md-search { padding: 0; }
 .px-search-wrap .md-search__form { border: 1px solid var(--px-line); background: var(--px-soft); border-radius: 5px; }
 .px-search-wrap .md-search__input { color: var(--px-ink); font-size: 14px; }
@@ -74,7 +74,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, label:focus-visibl
 .px-area + .px-area { border-left: 1px solid var(--px-line); }
 .px-area__top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; }
 .px-area__top svg { width: 37px; height: 37px; color: var(--px-blue); }
-.px-area__top > span { font-family: var(--md-code-font); font-size: 11px; color: #73828c; }
+.px-area__top > span { font-family: var(--md-code-font); font-size: 11px; color: var(--px-muted); }
 .px-area h3 { font-size: 24px; letter-spacing: -.035em; margin-bottom: 15px; }
 .px-area h3 span { display: block; }
 .px-area > p { font-size: 14px; line-height: 1.8; color: var(--px-muted); }
@@ -165,6 +165,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, label:focus-visibl
 .px-to-top span { margin-left: 14px; color: var(--px-blue); }
 .px-footer__bottom { padding-block: 19px; border-top: 1px solid var(--px-line); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; font-size: 10px; color: var(--px-muted); }
 .px-footer__bottom nav { display: flex; gap: 24px; }
+.px-footer__bottom > p a { text-decoration: underline; text-underline-offset: .15em; }
 .px-python-powered { display: inline-flex; align-items: flex-start; gap: 2px; flex-shrink: 0; }
 .px-python-powered img { display: block; width: 140px; height: 56px; }
 .px-python-powered > span { font-size: 11px; line-height: 1; }

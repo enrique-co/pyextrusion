@@ -1,0 +1,10 @@
+{% extends "main.html" %}
+
+{% block content %}
+  {% if page.meta.author_portrait %}
+    <img class="px-author-portrait" src="{{ page.meta.author_portrait.path | url | e }}"
+      alt="{{ config.site_author | e }}" width="{{ page.meta.author_portrait.width | e }}"
+      height="{{ page.meta.author_portrait.height | e }}">
+  {% endif %}
+  {{ super() }}
+{% endblock %}

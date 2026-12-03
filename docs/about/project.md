@@ -1,3 +1,8 @@
+---
+seo_title: "About PyExtrusion: Aluminium Extrusion Software"
+description: "See what PyExtrusion covers, who created it and how to use this direct aluminium extrusion toolkit in Python, JSON or at the command line."
+---
+
 # About PyExtrusion
 
 **PyExtrusion 0.20.0** is a deterministic engineering calculation toolkit for
@@ -8,7 +13,7 @@ direct aluminium extrusion.
 - Website: https://pyextrusion.com
 - PyPI: https://pypi.org/project/pyextrusion/
 - Source: https://github.com/enrique-co/pyextrusion
-- Author / maintainer: Enrique Calvo Ordonez
+- Creator and maintainer: [Enrique Calvo Ordonez](enrique-calvo-ordonez.md)
 - Licence: Apache-2.0
 
 The public package covers three working areas:

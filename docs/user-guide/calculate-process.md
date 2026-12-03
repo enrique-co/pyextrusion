@@ -1,3 +1,9 @@
+---
+seo_title: "Extrusion Billet Length Calculation in Python"
+description: "Use a quantity-free process calculation to determine billet length, cuts, table occupancy and press fit for a supported extrusion configuration."
+tech_article: true
+---
+
 # Calculate a process
 
 Use `calculate_process()` when you want to understand **how a profile fits a press** before specifying a production quantity.
@@ -8,7 +14,7 @@ from pyextrusion import calculate_process
 result = calculate_process(press, case)
 ```
 
-### Typical questions answered
+## Typical questions answered
 
 A process calculation can tell you:
 
@@ -42,7 +48,7 @@ print(result.extrusion_ratio)
 print(result.ram_speed_mm_s)
 ```
 
-### Full-pull trim and events
+## Full-pull trim and events
 
 ```python
 print(result.trim_total_per_billet_m)
@@ -53,17 +59,17 @@ print(result.internal_billet_transitions_per_pull)
 
 These are quantity-free configuration fields. `trim_per_pull_m` sums all contributions in the full pull; it is not always trim per incoming billet. Use the order's `production` counters for partial-pull accounting, not the per-full-pull counters multiplied by the number of pulls. See [trim topology](trim-topology.md).
 
-### Supported versus viable
+## Supported versus viable
 
 These are different ideas.
 
-#### Supported
+### Supported
 
 `result.supported` tells you whether the requested situation is covered by the current PyExtrusion model.
 
 Example of an unsupported situation: a geometry that would require more than two complete sequential profiles from one billet.
 
-#### Viable
+### Viable
 
 `result.viable` tells you whether a **supported** configuration can actually fit the press/process geometry.
 
@@ -78,21 +84,21 @@ else:
     print("Supported and viable")
 ```
 
-### Configuration names
+## Configuration names
 
 You may see names such as:
 
-#### `k_billets_1_profile`
+### `k_billets_1_profile`
 
 One continuous pull is formed from one or more billets. The number of billets per pull is calculated from the process and table geometry.
 
-#### `1_billet_2_profiles`
+### `1_billet_2_profiles`
 
 One billet produces two complete sequential pulls/profiles.
 
 PyExtrusion currently supports a maximum of two sequential profiles from one billet.
 
-### Billet recommendation
+## Billet recommendation
 
 PyExtrusion can return both:
 

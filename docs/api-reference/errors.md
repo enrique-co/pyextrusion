@@ -1,3 +1,8 @@
+---
+seo_title: "Validation Errors and CLI Exit Codes"
+description: "Look up PyExtrusion error codes, Python exception types and command-line exit codes for invalid or unsupported inputs."
+---
+
 # Error catalog
 
 PyExtrusion exposes stable **PX error codes**. These identify public input/configuration/result errors independently from operating-system CLI exit codes.

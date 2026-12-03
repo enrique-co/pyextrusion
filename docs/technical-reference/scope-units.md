@@ -1,3 +1,8 @@
+---
+seo_title: "Units and Scope of the Extrusion Calculation Model"
+description: "Check the units and notation used for direct extrusion geometry, masses, speeds, time and production quantities."
+---
+
 # Scope & Units
 
 ## Scope of the technical model

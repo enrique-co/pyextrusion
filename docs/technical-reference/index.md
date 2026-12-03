@@ -1,3 +1,8 @@
+---
+seo_title: "Technical Reference for Aluminium Extrusion Calculations"
+description: "Consult the public technical basis for extrusion geometry, losses, productivity, planning, input validation and model interpretation."
+---
+
 # Technical Reference
 
 The Technical Reference explains the public basis of PyExtrusion production

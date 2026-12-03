@@ -1,3 +1,8 @@
+---
+seo_title: "Extrusion Trim, Saw Events and Legacy Input Migration"
+description: "Interpret total trim per incoming billet, saw boundaries and partial pulls, and migrate legacy front-scrap data explicitly."
+---
+
 # Trim topology and legacy migration
 
 **PyExtrusion 0.19.0**. This is a physical behavior and public-input contract change, not a silent replacement of 0.18.0 results.

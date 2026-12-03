@@ -3,7 +3,7 @@
 [![CI](https://github.com/enrique-co/pyextrusion/actions/workflows/ci.yml/badge.svg)](https://github.com/enrique-co/pyextrusion/actions/workflows/ci.yml)
 [![Documentation](https://github.com/enrique-co/pyextrusion/actions/workflows/docs.yml/badge.svg)](https://github.com/enrique-co/pyextrusion/actions/workflows/docs.yml)
 [![PyPI](https://img.shields.io/pypi/v/pyextrusion.svg)](https://pypi.org/project/pyextrusion/)
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](https://pyextrusion.com/about/license/)
 
 
 **Engineering calculation toolkit for aluminium extrusion**
@@ -11,9 +11,9 @@
 
 Version: **0.20.0** — 2026-11-03. Reference: [tag v0.20.0](https://github.com/enrique-co/pyextrusion/tree/v0.20.0).
 
-Since 0.19.0, PyExtrusion provides `trim_total_per_billet_m`, explicit legacy migration, and corrected positive-trim multibillet final-saw events, including partial pulls. Read the [trim contract and migration guide](docs/user-guide/trim-topology.md) before migrating sequential-pull data. New examples below use the canonical total. Retain the original legacy file and migrate with a verified family; do not mechanically rename `front_scrap_m` in existing p=2 data.
+Since 0.19.0, PyExtrusion provides `trim_total_per_billet_m`, explicit legacy migration, and corrected positive-trim multibillet final-saw events, including partial pulls. Read the [trim contract and migration guide](https://pyextrusion.com/user-guide/trim-topology/) before migrating sequential-pull data. New examples below use the canonical total. Retain the original legacy file and migrate with a verified family; do not mechanically rename `front_scrap_m` in existing p=2 data.
 
-Version 0.18.0 corrects `butt_mm` as physical residual thickness inside the container: butt mass uses the container section, then converts once to incoming-billet equivalent length. Existing physical mm inputs and the measured incoming-billet coefficient override remain supported. Calculated lengths, losses and feasibility may differ from 0.17.0; see the [changelog](CHANGELOG.md).
+Version 0.18.0 corrects `butt_mm` as physical residual thickness inside the container: butt mass uses the container section, then converts once to incoming-billet equivalent length. Existing physical mm inputs and the measured incoming-billet coefficient override remain supported. Calculated lengths, losses and feasibility may differ from 0.17.0; see the [changelog](https://pyextrusion.com/about/changelog/).
 
 PyExtrusion is a deterministic Python toolkit for evaluating aluminium profiles on **direct extrusion presses**. The same calculation engine is available through Python, CLI and JSON workflows.
 
@@ -37,7 +37,7 @@ PyExtrusion includes a source-traced engineering layer, basic deterministic econ
 - Distinguish the selected production result from the automatic recommendation for the same current inputs and cuts.
 - Persist explicit choices with JSON schema 1.2; automatic inputs retain schema 1.1 and their previous behavior.
 
-See the [production-family guide](docs/user-guide/production-family.md). This is an operating choice, not an assessment of die strength.
+See the [production-family guide](https://pyextrusion.com/user-guide/production-family/). This is an operating choice, not an assessment of die strength.
 
 ## Retained from 0.19.0
 
@@ -242,6 +242,6 @@ MkDocs source is included under `docs/` and configured by `mkdocs.yml`. The docu
 ## Project identity
 
 - Project: **PyExtrusion**
-- Author: **Enrique Calvo Ordonez**
+- Creator and lead author: [Enrique Calvo Ordonez](https://pyextrusion.com/about/enrique-calvo-ordonez/)
 - Website: https://pyextrusion.com
 - License: **Apache-2.0**

@@ -1,3 +1,8 @@
+---
+seo_title: "Technical Sources for PyExtrusion Calculations"
+description: "Find the published technical sources for PyExtrusion and trace the public alloy aliases and analytical model boundaries."
+---
+
 # Technical Basis & References
 
 ## Technical basis and references

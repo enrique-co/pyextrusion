@@ -1,3 +1,8 @@
+---
+seo_title: "Command-Line Reference for Extrusion Calculations"
+description: "Run, validate and inspect PyExtrusion calculations from a terminal, with commands for version information, inputs and result selection."
+---
+
 # Command line interface
 
 PyExtrusion includes a CLI for engineers, scripts and AI/tool integrations.

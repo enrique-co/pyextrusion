@@ -1,3 +1,9 @@
+---
+seo_title: "Extrusion Scrap, Material Yield and Productivity"
+description: "Interpret modelled scrap, material utilisation and nominal, real gross and real net productivity, including the basis for each metric."
+tech_article: true
+---
+
 # Losses & Productivity
 
 ## Billet recommendation

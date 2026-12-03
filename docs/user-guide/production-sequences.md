@@ -1,3 +1,8 @@
+---
+seo_title: "Calculate Aluminium Extrusion Production Sequences"
+description: "Calculate continuous technical press time for an ordered list of jobs and inspect per-order and cumulative planning results."
+---
+
 # Calculate a sequence of production orders
 
 PyExtrusion can calculate a **user-supplied list of production orders in sequence**.
@@ -8,7 +13,7 @@ This feature is intentionally simple and deterministic:
 
 It does not decide what should run first.
 
-### Create production orders
+## Create production orders
 
 ```python
 from pyextrusion import ProductionOrder, PlanningRequest
@@ -32,7 +37,7 @@ orders = [
 ]
 ```
 
-### Calculate the sequence
+## Calculate the sequence
 
 ```python
 from pyextrusion import calculate_production_sequence
@@ -43,7 +48,7 @@ sequence = calculate_production_sequence(
 )
 ```
 
-### What PyExtrusion does
+## What PyExtrusion does
 
 For each order it:
 
@@ -74,7 +79,7 @@ sequence.orders[0].cumulative_end_min
 sequence.orders[0].planning
 ```
 
-### Optional theoretical clock time
+## Optional theoretical clock time
 
 You can provide a starting date/time:
 
@@ -92,7 +97,7 @@ PyExtrusion can then expose theoretical clock timestamps for each order.
 
 These timestamps are **not an industrial schedule**. They assume continuous technical press time.
 
-### No setup or waiting time is invented
+## No setup or waiting time is invented
 
 PyExtrusion does not insert time for:
 
@@ -108,7 +113,7 @@ PyExtrusion does not insert time for:
 
 This is deliberate. Such events can vary from minutes to hours or days and cannot be safely guessed from the information available to the calculation engine.
 
-### No automatic reordering
+## No automatic reordering
 
 If you send:
 
@@ -122,7 +127,7 @@ PyExtrusion returns the sequence in exactly that order.
 
 It does not move `OF-003` ahead of `OF-001`, even if another ordering might appear faster.
 
-### Quantity request restriction
+## Quantity request restriction
 
 Sequence orders should represent production quantities. Use:
 

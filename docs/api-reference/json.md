@@ -1,3 +1,8 @@
+---
+seo_title: "JSON Schemas for Extrusion Cases and Results"
+description: "Understand the JSON contracts for presses, cases and results, including explicit production-family selection and migration of legacy trim inputs."
+---
+
 # JSON workflows
 
 Automatic cases write **schema version 1.1**. Historical schemas `0.2` through `1.0` remain readable. PyExtrusion **0.20.0** writes **1.2** when a production family is explicitly selected.

@@ -34,11 +34,10 @@
     });
   }
   const search = document.querySelector('.px-search-trigger');
-  if (search) search.addEventListener('keydown', (event) => {
-    if (event.key === 'Enter' || event.key === ' ') {
-      event.preventDefault();
-      document.getElementById('__search').checked = true;
-      document.querySelector('.md-search__input')?.focus();
-    }
+  const dialog = document.querySelector('.px-search-wrap [role="dialog"]');
+  if (dialog) dialog.setAttribute('aria-label', 'Search documentation');
+  if (search) search.addEventListener('click', () => {
+    document.getElementById('__search').click();
+    document.querySelector('.md-search__input')?.focus();
   });
 })();

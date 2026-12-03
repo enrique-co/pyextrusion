@@ -1,8 +1,13 @@
+---
+seo_title: "Set Up an Aluminium Extrusion Press in PyExtrusion"
+description: "Define press and runout table inputs, billet ranges, container geometry and the saw kerfs used in production calculations."
+---
+
 # Define a press
 
 A `Press` represents one **direct extrusion press** and its relevant physical/operational limits.
 
-### Minimum information
+## Minimum information
 
 The simplest practical definition is:
 
@@ -18,7 +23,7 @@ press = Press(
 
 `table_length_m` is mandatory. PyExtrusion does not infer table length from nominal press size because two presses with the same nominal size may have very different runout tables.
 
-### Use real plant values whenever possible
+## Use real plant values whenever possible
 
 ```python
 press = Press(
@@ -37,7 +42,7 @@ press = Press(
 
 If you supply real plant dimensions, they take priority over PyExtrusion defaults.
 
-### Important public input ranges
+## Important public input ranges
 
 | Input | Supported range / rule |
 |---|---|
@@ -50,7 +55,7 @@ If you supply real plant dimensions, they take priority over PyExtrusion default
 
 The billet minimum must not be greater than the billet maximum.
 
-### Saw kerfs
+## Saw kerfs
 
 The three saw-related values are independent:
 
@@ -77,13 +82,13 @@ press = Press(
 )
 ```
 
-### Incoming-billet mass coefficient
+## Incoming-billet mass coefficient
 
 `billet_kg_per_mm_override` remains available for a measured mass per mm of original incoming billet. Without it, the coefficient is `density_kg_m3 * billet_area_m2 / 1000`. Results identify the source as `geometric` or `user_plant_override`.
 
 The override applies to incoming-billet length and billet-saw loss. Butt mass is instead `density_kg_m3 * container_area_m2 * butt_mm / 1000`; its incoming-billet equivalent is obtained by dividing that mass by the effective coefficient. A measured coefficient does not redefine container density. See [Geometry](../technical-reference/geometry.md#physical-butt-and-equivalent-incoming-billet-length) for the geometric upsetting limitation.
 
-### Defaults versus real values
+## Defaults versus real values
 
 PyExtrusion can infer several practical defaults from nominal press size when real values are unavailable. These defaults are intended to make preliminary calculations possible; they are **not universal press-design laws**.
 

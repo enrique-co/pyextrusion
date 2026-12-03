@@ -1,3 +1,8 @@
+---
+seo_title: "Public Formula Summary for Extrusion Calculations"
+description: "Review selected public relationships for area, extrusion ratio, speed, losses, productivity and timing in direct aluminium extrusion."
+---
+
 # Formula Summary
 
 ## Quick formula summary

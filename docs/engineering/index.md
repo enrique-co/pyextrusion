@@ -1,3 +1,8 @@
+---
+seo_title: "Aluminium Extrusion Engineering Models"
+description: "Explore analytical models for alloy rheology, equivalent-axisymmetric pressure and thermal estimates in direct aluminium extrusion."
+---
+
 # Engineering
 
 `pyextrusion.engineering` provides source-traced analytical building blocks for
