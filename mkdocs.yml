@@ -62,10 +62,14 @@ nav:
       - Thermal boundaries: engineering/thermal-boundaries.md
   - Engineering Library:
       - Overview: engineering-library/index.md
-      - engineering-library/geo-01-en.md
+      - Geometry & Kinematics:
+          - engineering-library/geo-01-en.md
+          - engineering-library/geo-02-en.md
       - Español:
           - Biblioteca: engineering-library/es/index.md
-          - engineering-library/geo-01-es.md
+          - Geometría y cinemática:
+              - engineering-library/geo-01-es.md
+              - engineering-library/geo-02-es.md
   - Technical Reference:
       - Overview: technical-reference/index.md
       - Scope & units: technical-reference/scope-units.md
