@@ -39,6 +39,8 @@
 \renewcommand{\headrulewidth}{0.5pt}
 \renewcommand{\footrulewidth}{0.3pt}
 \providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+% Pandoc 3.2+ wraps images. Keep the editorial dimensions below.
+\providecommand{\pandocbounded}[1]{#1}
 \setkeys{Gin}{width=.86\linewidth,height=67mm,keepaspectratio}
 \begin{document}
 \setlength{\abovedisplayskip}{8pt plus 2pt minus 2pt}
@@ -47,7 +49,7 @@
 \setlength{\belowdisplayshortskip}{6pt}
 {\sffamily\small\color{eelaccent}\textbf{$article_id$ \enspace · \enspace $article_type$}}\par
 \vspace{5pt}
-{\sffamily\LARGE\bfseries\color{eelblue}$title$}\par
+{\sffamily\LARGE\bfseries\color{eelblue}\raggedright\hyphenpenalty=10000 $title$\par}
 \vspace{3pt}
 {\sffamily Enrique Calvo Ordonez}\par
 {\sffamily\small \href{https://orcid.org/0009-0003-8673-1831}{ORCID 0009-0003-8673-1831}}\par
