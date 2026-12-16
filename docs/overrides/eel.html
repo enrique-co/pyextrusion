@@ -1,0 +1,70 @@
+{% extends "main.html" %}
+{% set es = page.meta.eel_lang == "es" %}
+{% block extrahead %}
+  {{ super() }}
+  <link rel="stylesheet" href="{{ 'stylesheets/eel.css' | url }}">
+  {% if page.meta.eel_article %}<link rel="license" href="{{ page.meta.license | e }}">{% endif %}
+  {% if config.extra.eel_preview %}<meta name="robots" content="noindex,nofollow">{% endif %}
+  {% for lang, path in page.meta.eel_alternates.items() %}
+  <link rel="alternate" hreflang="{{ lang }}" href="{{ (config.site_url ~ path) | e }}">
+  {% endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ (config.site_url ~ page.meta.eel_alternates.en) | e }}">
+  {% if page.meta.eel_article %}
+  <script type="application/ld+json">{{ {"@context":"https://schema.org", "@type":"TechArticle", "@id":page.canonical_url ~ "#article", "url":page.canonical_url, "mainEntityOfPage":page.canonical_url, "headline":page.title, "description":page.meta.description, "inLanguage":page.meta.eel_lang, "version":page.meta.version, "identifier":page.meta.article_id, "license":page.meta.license, "author":{"@type":"Person", "name":page.meta.author, "url":"https://pyextrusion.com/about/enrique-calvo-ordonez/", "sameAs":["https://orcid.org/0009-0003-8673-1831"]}} | tojson }}</script>
+  {% endif %}
+{% endblock %}
+{% block tabs %}
+  {% if "navigation.tabs" in features %}
+  <nav class="md-tabs" aria-label="{{ 'Navegación principal' if es else 'Main navigation' }}" data-md-component="tabs">
+    <div class="md-grid"><ul class="md-tabs__list">
+    {% for item in nav %}
+      {% if item.title == 'Engineering Library' %}
+      <li class="md-tabs__item md-tabs__item--active"><a class="md-tabs__link" href="{{ page.meta.eel_home | url }}">{{ 'Biblioteca de ingeniería' if es else 'Engineering Library' }}</a></li>
+      {% else %}
+      {% set dest = item.children[0].url if item.children else item.url %}
+      <li class="md-tabs__item"><a class="md-tabs__link" href="{{ dest | url }}">{{ item.title | e }}</a></li>
+      {% endif %}
+    {% endfor %}
+    </ul></div>
+  </nav>
+  {% endif %}
+{% endblock %}
+{% block site_nav %}
+  <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+    <div class="md-sidebar__scrollwrap"><div class="md-sidebar__inner">
+      <nav class="md-nav md-nav--primary" aria-label="{{ 'Biblioteca de ingeniería' if es else 'Engineering Library' }}" data-md-level="0">
+        <label class="md-nav__title" for="__drawer"><a href="{{ '.' | url }}" class="md-nav__button md-logo" aria-label="PyExtrusion">{% include "partials/logo.html" %}</a>PyExtrusion</label>
+        <ul class="md-nav__list" data-md-scrollfix>
+          <li class="md-nav__item"><a class="md-nav__link" href="{{ page.meta.eel_home | url }}">{{ 'Inicio de la biblioteca' if es else 'Library overview' }}</a></li>
+          <li class="md-nav__item md-nav__item--section"><span class="md-nav__link">{{ 'Geometría y cinemática' if es else 'Geometry & Kinematics' }}</span></li>
+          <li class="md-nav__item{% if page.meta.eel_article %} md-nav__item--active{% endif %}"><a class="md-nav__link{% if page.meta.eel_article %} md-nav__link--active{% endif %}" href="{{ page.meta.eel_article_path | url }}"{% if page.meta.eel_article %} aria-current="page"{% endif %}>GEO-01 · {{ page.meta.eel_article_title | e }}</a></li>
+          <li class="md-nav__item"><a class="md-nav__link" href="{{ 'user-guide/' | url }}">{{ 'Documentación general (EN)' if es else 'General documentation' }}</a></li>
+          <li class="md-nav__item"><a class="md-nav__link" href="{{ '.' | url }}">{{ 'Volver a PyExtrusion' if es else 'Back to PyExtrusion' }}</a></li>
+        </ul>
+      </nav>
+    </div></div>
+  </div>
+  <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc"><div class="md-sidebar__scrollwrap"><div class="md-sidebar__inner">{% include "partials/toc.html" %}</div></div></div>
+{% endblock %}
+{% block content %}
+  <div class="eel-content" lang="{{ page.meta.eel_lang }}">
+  {% if config.extra.eel_preview %}<div class="eel-preview">{{ 'Vista previa privada · No publicar' if es else 'Private preview · Not for publication' }}</div>{% endif %}
+  {% if page.meta.eel_article %}
+    <p class="eel-kicker">GEO-01 · {{ 'Nota técnica' if es else 'Engineering Note' }}</p>
+    <h1>{{ page.title | e }}</h1>
+    <p class="eel-byline"><strong>{{ page.meta.author | e }}</strong><br><a href="https://orcid.org/0009-0003-8673-1831">ORCID 0009-0003-8673-1831</a></p>
+  {% endif %}
+  <nav class="eel-actions" aria-label="{{ 'Acciones del artículo' if es else 'Article actions' }}">
+    {% if page.meta.eel_article %}<a class="md-button md-button--primary" href="{{ page.meta.eel_pdf | url }}" download>{{ 'Descargar PDF' if es else 'Download PDF' }}</a>{% endif %}
+    {% for lang, path in page.meta.eel_alternates.items() %}{% if lang != page.meta.eel_lang %}<a class="md-button" href="{{ path | url }}" hreflang="{{ lang }}">{{ 'Español' if lang == 'es' else 'English' }}</a>{% endif %}{% endfor %}
+  </nav>
+  <nav class="eel-local-nav" aria-label="{{ 'Navegación de la biblioteca' if es else 'Library navigation' }}"><a href="{{ page.meta.eel_home | url }}">{{ 'Inicio' if es else 'Overview' }}</a><a href="{{ page.meta.eel_article_path | url }}">GEO-01</a></nav>
+  {{ page.content }}
+  {% if page.meta.eel_article %}
+  <div class="eel-license">
+    <p>© 2026 {{ page.meta.author | e }} · <a rel="license" href="{{ page.meta.license | e }}">Creative Commons CC BY 4.0</a></p>
+    <p>{{ 'Licencia aplicable al texto y las ilustraciones propias de este artículo. Las obras de terceros citadas conservan sus propios derechos. El código Python de PyExtrusion se distribuye bajo Apache 2.0.' if es else 'This licence covers the original article text and illustrations. Third-party works cited retain their own rights. The PyExtrusion Python code is distributed under Apache 2.0.' }}</p>
+  </div>
+  {% endif %}
+  </div>
+{% endblock %}

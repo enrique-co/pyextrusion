@@ -29,6 +29,7 @@ hide:
     <span class="px-route-strip__label">EXPLORE THE LIBRARY</span>
     <a href="user-guide/">User Guide <span aria-hidden="true">↗</span></a>
     <a href="engineering/">Engineering <span aria-hidden="true">↗</span></a>
+    <a href="engineering-library/">Engineering Library <span aria-hidden="true">↗</span></a>
     <a href="technical-reference/">Technical Reference <span aria-hidden="true">↗</span></a>
     <a href="api-reference/">API Reference <span aria-hidden="true">↗</span></a>
     <a href="examples/">Examples <span aria-hidden="true">↗</span></a>

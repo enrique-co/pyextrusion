@@ -9,7 +9,7 @@
 <meta property="og:description" content="{{ page.meta.description | e }}">
 <meta property="og:url" content="{{ canonical | e }}">
 <meta property="og:site_name" content="{{ config.site_name | e }}">
-<meta property="og:type" content="{{ 'profile' if page.meta.author_profile else ('article' if page.meta.tech_article else 'website') }}">
+<meta property="og:type" content="{{ 'profile' if page.meta.author_profile else ('article' if page.meta.tech_article or page.meta.eel_article else 'website') }}">
 <meta property="og:image" content="{{ social_image | e }}">
 <meta property="og:image:alt" content="Technical pencil drawing of an aluminium extrusion profile with the PyExtrusion wordmark.">
 <meta property="og:image:width" content="1672">
@@ -26,7 +26,7 @@
   ] %}
 {% else %}
   {% set labels = {"about": "About", "api-reference": "API Reference", "engineering": "Engineering",
-                   "technical-reference": "Technical Reference", "user-guide": "User Guide"} %}
+                   "technical-reference": "Technical Reference", "user-guide": "User Guide", "engineering-library": "Engineering Library"} %}
   {% set section = page.url.split("/")[0] %}
   {% set section_url = home_url ~ (section ~ "/project/" if section == "about" else section ~ "/") %}
   {% set crumbs = namespace(items=[{"@type": "ListItem", "position": 1, "name": "Home", "item": home_url}]) %}

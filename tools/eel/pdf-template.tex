@@ -1,0 +1,59 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=20mm,top=21mm,bottom=20mm,headheight=16pt]{geometry}
+\usepackage{fontspec}
+\usepackage{amsmath}
+\usepackage{unicode-math}
+\setmainfont{DejaVu Serif}
+\setsansfont{DejaVu Sans}
+\setmathfont{latinmodern-math.otf}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{hyperref}
+\usepackage{xurl}
+\usepackage{titlesec}
+\definecolor{eelblue}{HTML}{37474F}
+\definecolor{eelaccent}{HTML}{087F78}
+\hypersetup{colorlinks=true,urlcolor=eelaccent,linkcolor=eelaccent,pdftitle={$title$},pdfauthor={Enrique Calvo Ordonez}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{3em}
+\setcounter{secnumdepth}{0}
+\captionsetup{font={small,sf},labelformat=empty,justification=raggedright,singlelinecheck=false}
+\makeatletter
+\def\fps@figure{H}
+\makeatother
+\titleformat{\section}{\Large\sffamily\bfseries\color{eelblue}}{}{0pt}{}
+\titleformat{\subsection}{\large\sffamily\bfseries\color{eelblue}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{13pt}{5pt}
+\titlespacing*{\subsection}{0pt}{10pt}{4pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{eelblue}\textbf{PyExtrusion} \enspace | \enspace Engineering Library}
+\fancyhead[R]{\sffamily\small\color{eelaccent}$article_id$}
+\fancyfoot[L]{\sffamily\footnotesize\color{eelblue}$if(preview_label)$$preview_label$ \enspace · \enspace $endif$pyextrusion.com}
+\fancyfoot[R]{\sffamily\small\thepage}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.3pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setkeys{Gin}{width=.86\linewidth,height=67mm,keepaspectratio}
+\begin{document}
+\setlength{\abovedisplayskip}{8pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{8pt plus 2pt minus 2pt}
+\setlength{\abovedisplayshortskip}{6pt}
+\setlength{\belowdisplayshortskip}{6pt}
+{\sffamily\small\color{eelaccent}\textbf{$article_id$ \enspace · \enspace $article_type$}}\par
+\vspace{5pt}
+{\sffamily\LARGE\bfseries\color{eelblue}$title$}\par
+\vspace{3pt}
+{\sffamily Enrique Calvo Ordonez}\par
+{\sffamily\small \href{https://orcid.org/0009-0003-8673-1831}{ORCID 0009-0003-8673-1831}}\par
+{\sffamily\footnotesize\color{eelblue}$preview_label$}\par
+\vspace{4pt}\hrule\vspace{6pt}
+$body$
+\par\vspace{8pt}
+{\sffamily\footnotesize\color{eelblue}$if(canonical_article)$\url{$canonical_article$}$else$\url{https://pyextrusion.com/}$endif$ \par © 2026 Enrique Calvo Ordonez \enspace · \enspace \href{$license$}{Creative Commons CC BY 4.0}\par $end_note$}\par
+\end{document}

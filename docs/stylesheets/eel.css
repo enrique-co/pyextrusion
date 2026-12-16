@@ -1,0 +1,20 @@
+/* Scoped to the engineering library; no other documentation styles changed. */
+.eel-content { min-width: 0; }
+.eel-content .eel-kicker { color: var(--md-accent-fg-color); font-weight: 700; font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; margin-bottom: .35rem; }
+.eel-content h1 { margin-top: .3rem; margin-bottom: .7rem; }
+.eel-content .eel-byline { color: var(--md-default-fg-color--light); font-size: .75rem; }
+.eel-content .eel-actions { display: flex; flex-wrap: wrap; gap: .45rem; margin: .8rem 0 1.2rem; }
+.eel-content .eel-actions .md-button { padding: .38rem .8rem; }
+.eel-content .eel-preview { font-size: .65rem; color: var(--md-default-fg-color--light); border-bottom: 1px solid var(--md-default-fg-color--lightest); padding-bottom: .35rem; }
+.eel-content .eel-card { border: 1px solid var(--md-default-fg-color--lightest); border-radius: .4rem; padding: 1rem; margin: .65rem 0 1.6rem; }
+.eel-content .eel-card h3 { margin-top: .3rem; }
+.eel-content .eel-figure { margin: 1.2rem 0; text-align: center; }
+.eel-content .eel-figure img { width: auto; max-width: 100%; max-height: 23rem; height: auto; background: white; border-radius: .2rem; }
+.eel-content .eel-figure figcaption { text-align: left; font-size: .68rem; font-style: normal; margin: .5rem 0; }
+.eel-content .eel-fullsize { font-size: .68rem; }
+.eel-content div.arithmatex { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+.eel-content .eel-local-nav { display: none; }
+@media (max-width: 76.234em) { .eel-content .eel-local-nav { display: flex; gap: 1rem; flex-wrap: wrap; border-bottom: 1px solid var(--md-default-fg-color--lightest); padding: .5rem 0; margin-bottom: .75rem; font-size: .7rem; } }
+
+.eel-content .eel-license { margin-top: 2rem; padding-top: .6rem; border-top: 1px solid var(--md-default-fg-color--lightest); font-size: .68rem; color: var(--md-default-fg-color--light); }
+.eel-content .eel-license p { margin: .3rem 0; }
