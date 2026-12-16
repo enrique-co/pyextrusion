@@ -60,6 +60,12 @@ nav:
       - Materials & rheology: engineering/materials-rheology.md
       - Mechanical baseline: engineering/mechanical-baseline.md
       - Thermal boundaries: engineering/thermal-boundaries.md
+  - Engineering Library:
+      - Overview: engineering-library/index.md
+      - engineering-library/geo-01-en.md
+      - Español:
+          - Biblioteca: engineering-library/es/index.md
+          - engineering-library/geo-01-es.md
   - Technical Reference:
       - Overview: technical-reference/index.md
       - Scope & units: technical-reference/scope-units.md
@@ -90,6 +96,9 @@ nav:
 
 plugins:
   - search
+
+hooks:
+  - tools/eel/hooks.py
 
 validation:
   nav:
@@ -122,6 +131,7 @@ extra_css:
   - stylesheets/extra.css
 
 extra:
+  eel_preview: false
   release_version: "0.20.0"
 
-copyright: "Copyright © 2026 Enrique Calvo Ordonez · PyExtrusion · Apache-2.0"
+copyright: "Copyright © 2026 Enrique Calvo Ordonez · Python code: Apache-2.0 · EEL articles: CC BY 4.0"
